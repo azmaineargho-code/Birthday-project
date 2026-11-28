@@ -38,11 +38,11 @@ function showResult(){
     let src;
     let title;
 
-        if((tags.includes("bondhu")|| tags.includes("joss"))&& tags.includes("2") && score>=23){
+        if((tags.includes("bondhu")|| tags.includes("joss"))&& tags.includes("2") && score>=24){
     src= "Best.mp4"
     title= "Love you twin😭";
         }
-else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=19){
+else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=20){
 src= "BRO.mp4";
 title="Let's get married👅🥀";
 }
