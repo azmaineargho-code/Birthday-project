@@ -43,7 +43,7 @@ function showResult(){
     title= "Love you twin😭";
         }
 else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=19){
-src= "Bro.mp4";
+src= "BRO.mp4";
 title="Let's get married👅🥀";
 }
 else{
