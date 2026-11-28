@@ -42,7 +42,7 @@ function showResult(){
     src= "Best.mp4"
     title= "Love you twin😭";
         }
-else if((tags.includes("0")||tags.includes("2")|| tags.includes("Real"))&& score<24&& score>=19){
+else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score<23&& score>=19){
 src= "Bro.mp4";
 title="Let's get married👅🥀";
 }
