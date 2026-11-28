@@ -42,9 +42,9 @@ function showResult(){
     src= "Best.mp4"
     title= "Love you twin😭";
         }
-else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=20){
+else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=19){
 src= "BRO.mp4";
-title="Buke ay Nigga👅🥀";
+title="Let's get married nigga👅🥀";
 }
 else{
 src= "Shinji birthday.mp4";
