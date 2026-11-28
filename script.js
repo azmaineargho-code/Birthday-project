@@ -44,7 +44,7 @@ function showResult(){
         }
 else if((tags.includes("0")||tags.includes("ogchar")|| tags.includes("Real"))&& score>=20){
 src= "BRO.mp4";
-title="Let's get married👅🥀";
+title="Buke ay Nigga👅🥀";
 }
 else{
 src= "Shinji birthday.mp4";
